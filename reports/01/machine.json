@@ -1,0 +1,15 @@
+{
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.9",
+  "torch": "2.14.0+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "sm": [
+    12,
+    0
+  ],
+  "bf16": true,
+  "nvml_start_mW": 14128,
+  "nvml_end_mW": 115760,
+  "peak_alloc_MiB": 815.25830078125
+}

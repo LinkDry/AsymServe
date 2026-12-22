@@ -1,0 +1,4 @@
+model initialized!
+Model parameters: 323,584
+D17 | temporal | mask=0.25 | NMSE=0.20410189 (-6.9015 dB)
+NotImplementedError: "mul_cuda" not implemented for 'BComplex32'

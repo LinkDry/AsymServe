@@ -1,0 +1,44 @@
+[
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_base.pkl",
+    "sha256": "5681e6dfbe3ebd358b01510f476b18a25a6616dcb5b88a31595b288aeba22fce"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_small.pkl",
+    "sha256": "d3b9163dbb13b17a44e561416a8d7c6982112e9be481f177f5698006b18a1fbb"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_large.pkl",
+    "sha256": "b95aa1edb6468d4a544bcaa2992861001d25e36cf5c30bba50c881ad009f6ba6"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D17/X_test.mat",
+    "sha256": "ec464e45a3f4c96c4a5f2e63f9b1817d5b2181f49a4f69e9a598f2df90f9416f"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D18/X_test.mat",
+    "sha256": "feea3178d24a5c5f551f16bf270d580259a67f061be04ee91cab96661692da0b"
+  },
+  {
+    "repo": "models/pku-pcni-lab/WiFo-2",
+    "revision": "133910df06cb1808ed3adf3c16ca8a62a92b10fd",
+    "file": "Tiny-dense/model_best.pkl",
+    "sha256": "26cced98a26459402794118ce1c6e2f70a2d12b1bdd34f64c276bab835d94cc4"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D17/X_test.pt",
+    "sha256": "ed86730df6d3b349fca2db4a9f1202137a5ccc2cbb819523096cf719c3054791"
+  }
+]
