@@ -1,0 +1,254 @@
+[
+  {
+    "repo": "models/pku-pcni-lab/WiFo-2",
+    "revision": "133910df06cb1808ed3adf3c16ca8a62a92b10fd",
+    "file": "Base-dense/model_best.pkl",
+    "sha256": "e097ba4a32511d78d244fceaba64d7e76f734bd09cd9d7c9e16c99d42c0d8a60"
+  },
+  {
+    "repo": "models/pku-pcni-lab/WiFo-2",
+    "revision": "133910df06cb1808ed3adf3c16ca8a62a92b10fd",
+    "file": "Little-dense/model_best.pkl",
+    "sha256": "b66d2211ba23992a373a596f718a94e4569b6802b3ea63f62a76d128b74ccf13"
+  },
+  {
+    "repo": "models/pku-pcni-lab/WiFo-2",
+    "revision": "133910df06cb1808ed3adf3c16ca8a62a92b10fd",
+    "file": "Small-dense/model_best.pkl",
+    "sha256": "23d6e3037d5bfccff4f569e89e6be42681a965fa044c1ebd64ca879885b9ce5c"
+  },
+  {
+    "repo": "models/pku-pcni-lab/WiFo-2",
+    "revision": "133910df06cb1808ed3adf3c16ca8a62a92b10fd",
+    "file": "Tiny-dense/model_best.pkl",
+    "sha256": "26cced98a26459402794118ce1c6e2f70a2d12b1bdd34f64c276bab835d94cc4"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_base.pkl",
+    "sha256": "5681e6dfbe3ebd358b01510f476b18a25a6616dcb5b88a31595b288aeba22fce"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_large.pkl",
+    "sha256": "b95aa1edb6468d4a544bcaa2992861001d25e36cf5c30bba50c881ad009f6ba6"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_little.pkl",
+    "sha256": "02633aceba7ae8931763772899a4529364f7734527b51558949c4433af60a3d5"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_small.pkl",
+    "sha256": "d3b9163dbb13b17a44e561416a8d7c6982112e9be481f177f5698006b18a1fbb"
+  },
+  {
+    "repo": "models/liuboxun/WiFo",
+    "revision": "8168bb2fc595558a436f40d63f6cbae06a0d19e5",
+    "file": "wifo_tiny.pkl",
+    "sha256": "b4db5bbeede86185f7c67915ad243c715563ac576d5636a313fbe376ad5366b2"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D1/X_test.mat",
+    "sha256": "5fcfebc2970735cbc2231ca78a73b7dec1e4789b9f429e12a2c5a7883eb1058d"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D10/X_test.mat",
+    "sha256": "a47ebcf0bf393e0a4618732b4aca27da3bb48b6e20b755113aeee868a47bfcce"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D11/X_test.mat",
+    "sha256": "8c6f2f2f8a7aedbb8bb6fa5d39830fe76c8173d3ec6b61bfd8e39089e2ada909"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D12/X_test.mat",
+    "sha256": "709f2634d140ebca1b5e22bafb237b5bb511ff74721da37cd63cc21ca434911b"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D13/X_test.mat",
+    "sha256": "9daaf866d2bb34b227120e431eabc40b9d900da7b9540465a172e04a681f1ea1"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D14/X_test.mat",
+    "sha256": "0f3aa3d2cf08abfd93f322a798fbfea8f2443a1a5e90bd6367fa4840ded38f97"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D15/X_test.mat",
+    "sha256": "97493cc787c9e15c4c6e35dfc26c722c84b30eb299b8734ec75d45a64565671a"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D16/X_test.mat",
+    "sha256": "cf7557c147d6012c23bd65c54ff693e09b9241c9e3a1341677f25328ab06b7c9"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D17/X_test.mat",
+    "sha256": "ec464e45a3f4c96c4a5f2e63f9b1817d5b2181f49a4f69e9a598f2df90f9416f"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D18/X_test.mat",
+    "sha256": "feea3178d24a5c5f551f16bf270d580259a67f061be04ee91cab96661692da0b"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D2/X_test.mat",
+    "sha256": "1204d385910aed4bd13deedc2c27af8267a392189dc87ba18dfef3b8c02a23f0"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D3/X_test.mat",
+    "sha256": "99b28581a4eb4106fdb395f21b76c5b1283dd9bfd6e6fe6f8408de5acfb873d4"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D4/X_test.mat",
+    "sha256": "8d8f2b2026f2441a31820a03d7706d0517a978eb342c7c7ed7fd2ee6db56f11b"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D5/X_test.mat",
+    "sha256": "ea37e286f17e92c9751b36daeb1c50e7753cac8251dfd042b74745172d56fab1"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D6/X_test.mat",
+    "sha256": "c2eed8e61fdc7d32f19eb059b37a374f80d98c6325bad4d0e537d7c7305fdaae"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D7/X_test.mat",
+    "sha256": "35f74e9b1fbf3f80a41089d40356cc92768f23d19819bbab477f871b76aa965f"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D8/X_test.mat",
+    "sha256": "fbef458cd6b8432a20035113983b7ba299f0bd69921d1a8f87e0bd3d49bfd757"
+  },
+  {
+    "repo": "datasets/liuboxun/WiFo-dataset",
+    "revision": "59bcb9c72ce82fb21f1be828a9f9c6bcb50643f6",
+    "file": "dataset/D9/X_test.mat",
+    "sha256": "f2ea6a71782b8f06aaae958433deed55001d7f847868008e5a7ae481309a95bc"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "Argos_43/X_test.pt",
+    "sha256": "cc4060943c771dc4084ff44d0ba49495668ad8bf0db3df54b4bf8413f3f18c01"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "Argos_56/X_test.pt",
+    "sha256": "0b19243f27f335d00865309d51343580e1556a1f1e26d8f3db15aa8266cba566"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D17/X_test.pt",
+    "sha256": "ed86730df6d3b349fca2db4a9f1202137a5ccc2cbb819523096cf719c3054791"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D17CE/X_test.pt",
+    "sha256": "86129e3741197d6bcb4b355a2ed4aa12c7861f3035b893809f8d311d1d0d025c"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D18/X_test.pt",
+    "sha256": "8adc002a97a7dfebeeb3772b717fb22eb266e6461ec75e74fff4a61bb5670a44"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D18CE/X_test.pt",
+    "sha256": "ef7bb78306dc58774513bc0af83bc7d59fa8932685815007b9444b40d825d29e"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D19/X_test.pt",
+    "sha256": "061afc2291d72160087bfb17f50df6fc5d1d91bd3e2569781effed769ce407bb"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "D19CE/X_test.pt",
+    "sha256": "2003cbc9a9877108e1e93f65081abcb5640d760c5aa8c4b9d60e8538b6a55567"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "O1drone/X_test.pt",
+    "sha256": "1c645492c6b29c336a890901688b2ccef7b0d41ba9d7f6fa832a34e9f3b36681"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "O1droneCE1/X_test.pt",
+    "sha256": "8721140b6b99cec7ee2a2935a6f9ee198466ff6fe5848f3d5fae59cb131919cb"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "RM_070703/X_test.pt",
+    "sha256": "b80414339fab094bccbde24f4f2f3389c709243af407448dd8b905559f61cae9"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "RM_070703_CE/X_test.pt",
+    "sha256": "dbefa2a64cf27dc24eb71b8994a97bf9e438df2f34504960510c5e229587821e"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "RM_070704/X_test.pt",
+    "sha256": "2d593bb53953f9aa733739586c22d064c83f121ab307127661bc636f09a6a0d6"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "RM_070704_CE/X_test.pt",
+    "sha256": "de056aeb81ab5c0cfdd64bc687f2fe8e5ac4b344eb457635de2c5977e1bb3684"
+  },
+  {
+    "repo": "datasets/pku-pcni-lab/WiFo-2",
+    "revision": "d624bd7211a3c12c5599f3d0fdde16b0c452a414",
+    "file": "SionnaRT15/X_test.pt",
+    "sha256": "a4dd4cd0a8ad35e669e1dbf30b3be9eaa81168b015a4f9b168d4d0f07dcaaeb8"
+  }
+]

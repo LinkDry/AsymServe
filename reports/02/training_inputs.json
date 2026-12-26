@@ -1,0 +1,98 @@
+[
+  {
+    "ds": "D3",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      8,
+      64
+    ],
+    "sha256_float32": "ceb2f9edf5cec783d43cdecfd7657b5a4d4e4025fe99ec8445201556619e8280"
+  },
+  {
+    "ds": "D4",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      32,
+      32
+    ],
+    "sha256_float32": "2232aaa3be1ef9a712a014f9f240dbaf91c38a6a78a86d209c6e3efc5c981f4f"
+  },
+  {
+    "ds": "D7",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      32,
+      32
+    ],
+    "sha256_float32": "6a5c962801c573dc3b9cb1e667f6f08d68c35d876ab9b16a748eb8a83fc02dd7"
+  },
+  {
+    "ds": "D8",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      16,
+      64
+    ],
+    "sha256_float32": "273ee572b3eb6f2ea0f5878dbfa6eb1982b7988ab97caa3d683217a4c80e95f5"
+  },
+  {
+    "ds": "D11",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      16,
+      64
+    ],
+    "sha256_float32": "5f44ea19776f5ac157c36f6a21ba2f9fcf61d35c4508353a83228de1cd500bc3"
+  },
+  {
+    "ds": "D12",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      32,
+      32
+    ],
+    "sha256_float32": "59ba36d70adb22c7ada5b68904b3bdee58ac3ab2e19fdbcadcea619fe0982ef2"
+  },
+  {
+    "ds": "D13",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      24,
+      16,
+      64
+    ],
+    "sha256_float32": "29d77142d25be95a6682684106c47d67e1c3a96f5a8b40ba0163293ed541b858"
+  },
+  {
+    "ds": "D16",
+    "selection": "X_train[...,0:512]",
+    "shape": [
+      512,
+      2,
+      16,
+      32,
+      32
+    ],
+    "sha256_float32": "cedf603d8ef44a74e5d83d24e03c4d1fdc1540ceca30034e3da7d63e1bc7424d"
+  }
+]

@@ -1,0 +1,43 @@
+Abandoned trial, synchronization timeout (trace excerpt):
+Timeout (0:00:40)!
+  File "site-packages\torch\cuda\streams.py", line 108 in synchronize
+Completed trial, per-case median us truncated to integer:
+v1 E3+base 4 {'serial': 1884, 'dual': 1636, 'split_graph': 1880, 'prefix': 1794, 'prefix_merge': 1633}
+v1 small+base 4 {'serial': 1777, 'dual': 1529, 'split_graph': 1774}
+v1 tiny+base 4 {'serial': 1455, 'dual': 1315, 'split_graph': 1452}
+v1 E3+base 8 {'serial': 3229, 'dual': 3313, 'split_graph': 3209, 'prefix': 3059, 'prefix_merge': 2653}
+v1 small+base 8 {'serial': 2896, 'dual': 2980, 'split_graph': 2890}
+v1 tiny+base 8 {'serial': 2334, 'dual': 2415, 'split_graph': 2335}
+v1 E3+base 16 {'serial': 5067, 'dual': 5158, 'split_graph': 5071, 'prefix': 4713, 'prefix_merge': 4540}
+v1 small+base 16 {'serial': 4407, 'dual': 4486, 'split_graph': 4402}
+v1 tiny+base 16 {'serial': 3618, 'dual': 3698, 'split_graph': 3616}
+v1 D17+D8 4 {'serial': 2114, 'dual': 1749, 'split_graph': 2113, 'padded': 1755, 'bucket': 1781, 'equal': 1712}
+v1 D17+D8 8 {'serial': 3648, 'dual': 3736, 'split_graph': 3649, 'padded': 2746, 'bucket': 2765, 'equal': 2680}
+v1 D17+D8 16 {'serial': 5826, 'dual': 5922, 'split_graph': 5832, 'padded': 4588, 'bucket': 4647, 'equal': 4496}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v1 D17+D3 4 {'serial': 1970, 'dual': 1519, 'split_graph': 1962, 'padded': 1730, 'bucket': 1474}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v1 D17+D3 8 {'serial': 2830, 'dual': 2886, 'split_graph': 2819, 'padded': 2721, 'bucket': 2355}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v1 D17+D3 16 {'serial': 4592, 'dual': 4690, 'split_graph': 4586, 'padded': 4466, 'bucket': 3725}
+v2 E3+base 4 {'serial': 1036, 'dual': 860, 'split_graph': 1035, 'prefix': 970, 'prefix_merge': 894}
+v2 small+base 4 {'serial': 977, 'dual': 836, 'split_graph': 977}
+v2 tiny+base 4 {'serial': 867, 'dual': 762, 'split_graph': 863}
+v2 E3+base 8 {'serial': 1658, 'dual': 1392, 'split_graph': 1658, 'prefix': 1596, 'prefix_merge': 1498}
+v2 small+base 8 {'serial': 1581, 'dual': 1379, 'split_graph': 1577}
+v2 tiny+base 8 {'serial': 1283, 'dual': 1176, 'split_graph': 1275}
+v2 E3+base 16 {'serial': 2906, 'dual': 2601, 'split_graph': 2898, 'prefix': 2778, 'prefix_merge': 2283}
+v2 small+base 16 {'serial': 2641, 'dual': 2396, 'split_graph': 2637}
+v2 tiny+base 16 {'serial': 2068, 'dual': 1875, 'split_graph': 2070}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 D17+D18 4 {'serial': 1594, 'dual': 1383, 'split_graph': 1593, 'padded': 1839, 'bucket': 1451}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 D17+D18 8 {'serial': 2705, 'dual': 2241, 'split_graph': 2705, 'padded': 2799, 'bucket': 2480}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 D17+D18 16 {'serial': 4419, 'dual': 3969, 'split_graph': 4408, 'padded': 4307, 'bucket': 3295}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 RM_070703+D18 4 {'serial': 1614, 'dual': 1396, 'split_graph': 1612, 'padded': 1824, 'bucket': 1300}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 RM_070703+D18 8 {'serial': 2367, 'dual': 2078, 'split_graph': 2379, 'padded': 2836, 'bucket': 2203}
+varlen unavailable USE_FLASH_ATTENTION was not enabled for build.
+v2 RM_070703+D18 16 {'serial': 3771, 'dual': 3316, 'split_graph': 3768, 'padded': 4382, 'bucket': 2891}
