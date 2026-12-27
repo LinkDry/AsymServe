@@ -1,0 +1,9 @@
+group,policy,max_rate_all99,max_goodput_all99,max_rate_mean99
+B,asym,2000,1972.30796,2000
+B,guard,2000,1976.88411,2000
+B,hybrid,2000,1978.68421,2000
+B,little,2000,1977.85475,2000
+B,pool,1200,1176.76366,1200
+B,static,,,
+B,staticpool,,,1200
+B,whole,2000,1967.74505,2000
