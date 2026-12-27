@@ -2,6 +2,14 @@
 
 面向无线基础模型的非对称弹性推理服务系统。目标为 IEEE IWQoS 10 页全文。研究重点是单卡排队、信道预测老化与弹性执行之间的关系。
 
+## 第 03.6 轮 · FP16 交错复验，No-Go
+
+[中文报告与七张诊断图](reports/03_6/README.md) · [1296 次正式运行](reports/03_6/test/runs.csv) · [六种子汇总](reports/03_6/test/results.csv) · [四格消融](reports/03_6/test/effect_intervals.csv)
+
+- RTX 5060 Ti、WiFo-2 Dense、真实 CSI 和合成到达。FP16 在线范围独立选图命中 173/174。正式复验前冻结策略，每个测试种子随机交错重复三遍。
+- B1 1200、2000/s 有效 NMSE 比 EDF Little 低 16.42%、4.40%，仍有 2、21 次违约。B1 3200/s、B2 4000/s 已有 99.50%、98.74% 的请求走 Little，全局 99% SLO 只通过 8/18、4/18 次。
+- 2 ms 同步上报、统一 5 ms SLO、4000/s 下，v3 全部 18 次达标，对强制双流有效 NMSE 和 P99 分别低 12.85%、11.02%，按时吞吐基本相同。保留自动选图，建议关闭默认拆批。暂缓第 4 轮。
+
 ## 第 03.5 轮 · 策略复验，No-Go
 
 [中文报告与六张诊断图](reports/03_5/README.md) · [正式结果](reports/03_5/test/results.csv) · [逐种子](reports/03_5/test/seeds.csv) · [99% 容量](reports/03_5/test/capacity.csv)
