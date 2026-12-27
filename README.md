@@ -2,6 +2,28 @@
 
 面向无线基础模型的非对称弹性推理服务系统。目标为 IEEE IWQoS 10 页全文。研究重点是单卡排队、信道预测老化与弹性执行之间的关系。
 
+## 第 04 轮 · IWQoS 终版系统评测，待终审
+
+[中文报告与 9 张诊断图](reports/04/README.md) · [统一中文表](reports/04/tables.md) · [全部派生 CSV](reports/04/derived/) · [独立复核](reports/04/verification.txt) · [一键重建](scripts/r4/rebuild.ps1)
+
+- 默认系统为 noShed，使用 FP16、统一 EDF 队列、特征效用与连续阴影、异构自动选图。SLO 和 Fresh 是可选过载合同。RTX 5060 Ti 单卡新增 1,539 次运行、4,014,990 次到达、3,889,890 次计分。
+- 同期新种子 B1 1200/2000/s 相对 EDF Little 有效 NMSE 低 14.35% / 4.46%。P2U 5000/s 相对双流、填充、只同形低 23.8% / 16.6% / 32.3%。外部混合轨迹的 2 ms 上报下，SLO 合同将违约从 6.35% 降到 3.05%。
+- 边界包括共置时冻结预算低估阻塞、功率采样与累计计数分歧、150 W 限制无权限、错峰四用户 ZF 的组完成损失。未作全谱容量或普遍通信速率优势承诺。待终审后再写论文。
+
+## R1–R4 成果索引
+
+|轮次|主要证据|报告|
+|---|---|---|
+|R1|WiFo 真机层耗时、CUDA Graph、排队老化|[01](reports/01/README.md)|
+|R2|WiFo-2 Dense、浅层蒸馏探针、多模型池与异形执行|[02](reports/02/README.md)|
+|R3|物理时隙、跨场景效用、真实队列与三档分队风险|[03](reports/03/README.md)|
+|R3.5|公共 EDF、阻塞阴影、FP16 数值检查|[03_5](reports/03_5/README.md)|
+|R3.6|FP16 标定、交错配对、跨槽阴影与拆批消融|[03_6](reports/03_6/README.md)|
+|R3.7|双截止期、提前剥离、LNO 与无剥离对照|[03_7](reports/03_7/README.md)|
+|R4|外部回放、共置、能效、组件阶梯、共同帧 ZF|[04](reports/04/README.md)|
+
+以下记录各轮当时的实验判断。3.7 轮 No-Go 针对默认物理剥离合同，后续选定 noShed 进入第 4 轮。
+
 ## 第 03.7 轮 · 前置剥离与同步异构选图，No-Go
 
 [中文报告与八张诊断图](reports/03_7/README.md) · [全量测点表](reports/03_7/tables.md) · [2592 条正式轨迹](reports/03_7/test/runs.csv) · [请求配对](reports/03_7/test/changes.csv)

@@ -1,0 +1,7 @@
+matrix PASS 645 jobs 645000 arrivals 643873 executed 580500 scored
+fill PASS 414 jobs 414000 arrivals 414000 executed 372600 scored
+zf PASS 144 jobs 144000 arrivals 143932 executed 129600 scored
+trace PASS 54 jobs 1521990 arrivals 1519050 executed 1521990 scored
+contend PASS 180 jobs 540000 arrivals 540000 executed 540000 scored
+power PASS 54 jobs 702000 arrivals 702000 executed 702000 scored
+offset PASS 48 jobs 48000 arrivals 48000 executed 43200 scored
