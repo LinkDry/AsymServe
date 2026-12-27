@@ -1,0 +1,94 @@
+{
+  "primary": "v4",
+  "config": {
+    "beta": 0.062,
+    "lookback": 4000,
+    "history": 80000,
+    "min_history": 16000,
+    "high_async": 2650,
+    "high_sync": 3450,
+    "instant_async": 2750,
+    "instant_sync": 4250,
+    "wait_async": 325,
+    "queue": 4,
+    "wait": 450,
+    "strict_max": 4,
+    "tail": "p95"
+  },
+  "shed": "p50",
+  "development": [
+    7371,
+    7372,
+    7373
+  ],
+  "test": [
+    9711,
+    9712,
+    9713,
+    9714,
+    9715,
+    9716
+  ],
+  "repetitions": 3,
+  "order_seed": 7377,
+  "n": 1000,
+  "drop": 100,
+  "period_us": {
+    "B1": 0,
+    "B2": 1000,
+    "P2U": 2000,
+    "P2M": 2000
+  },
+  "rates": {
+    "B1": [
+      1200,
+      2000,
+      2600,
+      3200,
+      4000
+    ],
+    "B2": [
+      2000,
+      3000,
+      4000,
+      6000
+    ],
+    "P2U": [
+      2000,
+      3000,
+      4000,
+      5000,
+      6000
+    ],
+    "P2M": [
+      3000,
+      4000,
+      5000
+    ]
+  },
+  "jobs": 2592,
+  "aggregation": "per-seed median then seed mean, raw run SLO pass; charge every shed as violation and NMSE 1",
+  "order_digest": "7c1a27cdd52c6f568a2699f3ab82f6a92780856423fbd6f15b9d5b5cc0a08b77",
+  "sha256_lf": {
+    "scripts/r37/runtime.py": "e387933b07b1d1cbaa80cefa3c2596a537c36e9c906320a49564271fdcd42b5d",
+    "scripts/r37/run.py": "7389b408bb68cb67d1ee1027c64b90f181eafeac5c55dadf72f3c990d1fb3b31",
+    "scripts/r37/choose.py": "0ea770453eb2a530b18d5e96e13111b567c74676fb5384d32d3b1d33b414012f",
+    "scripts/r37/metrics.py": "bd988c0acdb977847bd77a871c36b2cc109b1701921e927826efb29125c57c89",
+    "scripts/r37/line.txt": "a02720dd5b258328741fb6ced6df99d1e8c9ff34366952ee3c4374a5eaf76ac9",
+    "scripts/r36/base.py": "9919abd85cd6c7f300593f302d4d4dac7f3fecbbc76a47c115f955688fb1873f",
+    "scripts/r36/features.c": "95ea8d34d3969a900530a415059b41c3ce4973ffcbe58e1531df2a83479f0223",
+    "scripts/r3/engine.py": "f95c435b5a257da426a159f1b3c5015961878961d6a39a3057e17f2ee2bcb985",
+    "scripts/r3/service.py": "bf73745624394282c788e8da31f1932355227022d054615e4f3871f0f01781af",
+    "scripts/r35/dispatch.py": "60949cc2a0ed62f1ce9309aaf9cae626d117df93c7f4377515159af68075a2ae",
+    "scripts/r2/sweep.py": "3b7461eb437ab25d3d65dba3c31b5f322e465b316249220819f02234a74043be",
+    "scripts/r2/core.py": "eb06440c59f79435a88cfd77bbcd1ba952ed739a952e69dff1470f3475454858",
+    "scripts/r2/assets.py": "1cdd9d9aa3be7ef742453568a4433168f727bc9aca7c7bbf2da35df2f177e6e4",
+    "reports/03/protocol.csv": "d88f4b1f4a513b581e22cfbdcbd940130647ef9b9e204486c34665ef748b799c",
+    "reports/03_6/selector.csv": "58d7709f592c902f92634576810994a90aa0d97d224f34e05fd8109ddf726ff0",
+    "reports/03_6/host.csv": "466c1951ab5e5842a67b6d9424247179035c2b81a718c20cbad754543964e1ec",
+    "reports/03_6/utility.csv": "ecefa45f2143b7be4dfe3944d87e470f61a9a518d20359a9aec73395c974b3c5",
+    "reports/03_6/bins.csv": "893c761c342f0f2ed072227cf8bc381187c140823750c2c5d8fbc6d914e2293b",
+    "reports/03_6/lno.csv.gz": "4772ca18121b21ebf5084dd7ba8b1ef352e76307f06bffd7870c89d75ee1a072"
+  },
+  "dll": "5e559e37ce0f5c5c666e5446228fe951adedccef29b8a34b12aa652ad5081eed"
+}
