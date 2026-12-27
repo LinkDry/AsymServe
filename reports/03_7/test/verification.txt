@@ -1,0 +1,5 @@
+Frozen code, inputs, and randomized blocks PASS
+pass 0 counted 777600 batches 335256 shed incl warm 14764 PASS
+pass 1 counted 777600 batches 337187 shed incl warm 14139 PASS
+pass 2 counted 777600 batches 337072 shed incl warm 14316 PASS
+All summaries PASS
