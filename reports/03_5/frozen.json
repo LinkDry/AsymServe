@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "beta": 0.057,
+    "lookback": 4000,
+    "bypass_rate": 0.00325,
+    "bypass_queue": 4,
+    "bypass_wait": 500,
+    "strict_max": 4,
+    "negative": -0.01,
+    "positive": 0.05
+  },
+  "calibration": [
+    535,
+    536
+  ],
+  "test": [
+    7511,
+    7512,
+    7513,
+    7514,
+    7515
+  ],
+  "rates": {
+    "B1": [
+      1200,
+      2000,
+      2600,
+      3200
+    ],
+    "B2": [
+      2000,
+      3000,
+      4000,
+      6000,
+      8000
+    ]
+  },
+  "primary": "v2: EDF prefix up to depth 4, anchored compatible fill above 4, no split",
+  "gated": "gate",
+  "jobs": 555,
+  "order_rng": 877,
+  "eval_id_min": 100,
+  "requests": 1000,
+  "sha256_lf": {
+    "scripts/r35/dispatch.py": "60949cc2a0ed62f1ce9309aaf9cae626d117df93c7f4377515159af68075a2ae",
+    "scripts/r35/prep.py": "9372fbc36a31e9d9f7c05a2505fb4bf129c595248f7987e12b37ea3cba14fd4c",
+    "scripts/r35/run.py": "0a1c56da8f98390deeae1e603281538d70d7051ec6008c8694268061dd07cec1",
+    "scripts/r35/lock.py": "f4497f42538e285ae69889a22c4700ff72b7ce9434b2482f7edcaf34da26af3d",
+    "scripts/r3/service.py": "bf73745624394282c788e8da31f1932355227022d054615e4f3871f0f01781af",
+    "scripts/r3/engine.py": "f95c435b5a257da426a159f1b3c5015961878961d6a39a3057e17f2ee2bcb985",
+    "scripts/r3/features.c": "8ca31110e9e1571b077b2881d9d91a5420408ea15386c2350192da340b0448ee",
+    "reports/03/bins.csv": "85cfa827e47e39584f66f67bd928d76ba782cdf4d7abfa747b685d9ba127a3c1",
+    "reports/03/protocol.csv": "d88f4b1f4a513b581e22cfbdcbd940130647ef9b9e204486c34665ef748b799c",
+    "reports/03/selector.csv": "8039d98fac2f0b065306108e538840e945b6de006d688902e4b1f8a0fa3a9348",
+    "reports/03_5/host.csv": "9cfbbb181b0bd6536526c7cd447246211ea210a4046eac69e26d482bec717c84",
+    "reports/03_5/utility.csv": "fe3528f0a526160c0a24b67c77ae5b6b7572c23b51791bcaa79a0e894fa98186",
+    "reports/03_5/split_time.csv": "1e2b8e0ae64507765a393c85a9395c93590cd1109954340a47a030ffbbad4519"
+  }
+}
