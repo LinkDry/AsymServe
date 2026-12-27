@@ -1,0 +1,9 @@
+power.limit [W], power.default_limit [W], power.min_limit [W], power.max_limit [W]
+180.00 W, 180.00 W, 150.00 W, 180.00 W
+Failed to set power management limit for GPU 00000000:01:00.0: Insufficient Permissions
+Terminating early due to previous errors.
+exit=4
+power.limit [W]
+180.00 W
+power.limit [W]
+180.00 W
