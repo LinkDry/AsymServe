@@ -6,14 +6,18 @@ import requests
 from requests.adapters import HTTPAdapter
 
 ROOT = Path(os.getenv("SOM_ROOT","E:/Projects/SoM"))
-ASSET = Path(os.getenv("ASYM_ASSET","E:/Projects/AsymServe-assets"))
+ASSET = Path(os.getenv("ASYM_ASSET",".local/assets"))
+MODELS, DATASETS = ROOT, ROOT / "dataset"
+if not ROOT.exists() and "SOM_ROOT" not in os.environ:
+    DATASETS = Path(__file__).resolve().parents[3] / "数据资产"
+    MODELS = DATASETS / "模型"
 OUT=Path("reports/02")
-V1=ROOT/"dataset/RF-only_channel_dataset_for_WiFo"
-V2=ROOT/"dataset/WiFo-2"
+V1=DATASETS/"RF-only_channel_dataset_for_WiFo"
+V2=DATASETS/"WiFo-2"
 SIZES=["tiny","little","small","base"]
 def ckpt(s):
     k=f"{s.capitalize()}-dense/model_best.pkl"
-    p=ROOT/"WiFo-2/WiFo-2"/k
+    p=MODELS/"WiFo-2/WiFo-2"/k
     return p if p.is_file() else ASSET/k
 
 def digest(path):
@@ -38,7 +42,7 @@ def verify(repo):
                 if file.status_code!=200: raise RuntimeError((k,file.status_code))
                 assert hashlib.sha256(file.content).hexdigest()==item["lfs"]["sha256"]
                 p.write_bytes(file.content)
-        elif repo.startswith("models"): p=ROOT/"WiFo/WiFo"/k
+        elif repo.startswith("models"): p=MODELS/"WiFo/WiFo"/k
         elif repo.endswith("WiFo-2"): p=V2/k
         else: p=V1/k
         h=digest(p)

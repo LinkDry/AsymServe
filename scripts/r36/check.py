@@ -1,5 +1,8 @@
 from analyze import *
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from asset_audit import check_archive_hash
 import hashlib, json, bisect, re, ast
 D=Path("reports/03_6")
 def check(mode):
@@ -45,7 +48,7 @@ def check(mode):
         assert (o.groupby(J).rep.nunique()==3).all() and (o.groupby(L).seed.nunique()==6).all()
         assert hashlib.sha256(json.dumps(o.values.tolist()).encode()).hexdigest()==cfg["order_digest"]
         for p,h in cfg["sha256_lf"].items():
-            assert hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest()==h,p
+            check_archive_hash(p,hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest(),h)
         for field,threshold in [("B1","high_async"),("B2","high_sync"),("P2","high_sync")]:
             v=bd[bd.group==field]
             assert ((v.sustained>=cfg["config"][threshold])==v.pressure).all()

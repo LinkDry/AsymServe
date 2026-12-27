@@ -1,13 +1,16 @@
 """Independent reconstruction of queues, exclusive execution vs shed, deadlines and scores."""
 from analyze import *
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from asset_audit import check_archive_hash
 import hashlib, ast, bisect, re
 manifest=json.loads((D/"frozen.json").read_text(encoding="utf8"))
 
 def structural():
     for p in Path("scripts/r37").glob("*.py"):ast.parse(p.read_text(encoding="utf8"))
     for p,h in manifest["sha256_lf"].items():
-        assert hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest()==h,p
+        check_archive_hash(p,hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest(),h)
     assert not set(manifest["development"])&set(manifest["test"])
     o=pd.read_csv(R/"order.csv")
     assert hashlib.sha256(json.dumps(o.values.tolist()).encode()).hexdigest()==manifest["order_digest"]

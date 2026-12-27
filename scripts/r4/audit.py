@@ -1,6 +1,9 @@
 """Read the raw artifacts independently of the scoring and plotting code."""
 from plan import *
-import numpy as np,pandas as pd,sys,re
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from asset_audit import check_archive_hash
+import numpy as np,pandas as pd,re
 base=D/"derived"
 def close(a,b,eps=1e-7):
     np.testing.assert_allclose(a,b,rtol=0 if eps==.00006 else eps,atol=eps,equal_nan=True)
@@ -9,7 +12,8 @@ def check(mode):
     w=json.loads((D/(mode+".json")).read_text())
     for file,h in w["files"].items():
         if file=="load.dll" and not (A/file).exists():continue
-        assert sha(next(p/file for p in (S,D,A) if (p/file).exists()))==h
+        path=next(p/file for p in (S,D,A) if (p/file).exists())
+        check_archive_hash(path,sha(path),h)
     order=pd.read_csv(q/"order.csv")
     assert order.iloc[:,1:].values.tolist()==w["jobs"]
     if mode!="offset":assert w["jobs"]==globals()["order"](mode)

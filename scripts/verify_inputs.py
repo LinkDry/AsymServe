@@ -24,7 +24,11 @@ for name,rev,folder,files in spec:
     meta=r.json()
     assert meta["sha"]==rev
     for k in files:
-        with (root/folder/k).open("rb") as f:
+        directory = root/folder
+        if not root.exists() and "SOM_ROOT" not in os.environ:
+            shared = Path(__file__).resolve().parents[2] / "数据资产"
+            directory = shared/"模型"/folder if name.startswith("models") else shared/folder.removeprefix("dataset/")
+        with (directory/k).open("rb") as f:
             digest=hashlib.file_digest(f,"sha256").hexdigest()
         assert digest==next(i for i in meta["siblings"] if i["rfilename"]==k)["lfs"]["sha256"]
         rows.append(dict(repo=name,revision=rev,file=k,sha256=digest))

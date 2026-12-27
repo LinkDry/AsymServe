@@ -238,7 +238,7 @@ WiFo-2 B=16 绝对结果。每格为请求每秒 / 整批 P99 毫秒。
 在根目录按以下顺序单进程执行。沿用第 1 轮依赖与源码目录 .local/WiFo、.local/WiFo-2。默认只读 E:/Projects/SoM 下的 WiFo/WiFo、WiFo-2/WiFo-2 及 dataset 中两个数据目录。缺少的三档 v2 权重与学生检查点存放在 E:/Projects/AsymServe-assets。重跑会覆盖同名 CSV、图和本地学生权重。公开仓库当前版本若变化，应先按清单固定版本再验证。仅做离线核对可直接运行最后一条。
 
 ~~~powershell
-$env:JOBLIB_TEMP_FOLDER = 'E:/Projects/AsymServe-assets'
+$env:JOBLIB_TEMP_FOLDER = (Resolve-Path '.local').Path
 python -B scripts/r2/assets.py
 python -B scripts/r2/core.py
 python -B scripts/r2/sweep.py v2

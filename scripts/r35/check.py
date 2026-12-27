@@ -3,6 +3,9 @@ import pandas as pd
 import numpy as np
 import re, ast, json, hashlib, bisect
 from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from asset_audit import check_archive_hash
 from analyze import D,K
 
 def verify(mode,n):
@@ -78,7 +81,7 @@ def main():
     for p in Path("scripts/r35").glob("*.py"):ast.parse(p.read_text(encoding="utf-8"))
     cfg=json.loads((D/"frozen.json").read_text())
     for p,h in cfg["sha256_lf"].items():
-        assert hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest()==h
+        check_archive_hash(p,hashlib.sha256(Path(p).read_bytes().replace(b"\r\n",b"\n")).hexdigest(),h)
     assert not set(cfg["calibration"])&set(cfg["test"])
     assert (pd.read_csv(D/"calibration.csv.gz")["sample"]%2==0).all()
     assert len(pd.read_csv(D/"split_time.csv"))==1280

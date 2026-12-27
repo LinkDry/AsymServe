@@ -39,7 +39,7 @@ def manifest():
         aggregation="per-seed median then seed mean, raw run SLO pass; charge every shed as violation and NMSE 1",
         order_digest=sha(json.dumps(jobs("test")).encode()),
         sha256_lf={p.as_posix():sha(p.read_bytes().replace(b"\r\n",b"\n")) for p in paths},
-        dll=sha(Path("E:/Projects/AsymServe-assets/features16.dll").read_bytes()))
+        dll=sha(Path(".local/assets/features16.dll").read_bytes()))
 
 class Recorder:
     def __init__(self,f,header,rep):

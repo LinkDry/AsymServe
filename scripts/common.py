@@ -12,8 +12,11 @@ import numpy as np
 
 sys.path.insert(0, os.getenv("WIFO_SRC", ".local/WiFo/src"))
 from model import WiFo, WiFo_model
-WEIGHTS = Path(os.getenv("WIFO_WEIGHTS", "E:/Projects/SoM/WiFo/WiFo"))
-DATA = Path(os.getenv("WIFO_DATA", "E:/Projects/SoM/dataset/RF-only_channel_dataset_for_WiFo/dataset"))
+_root = Path(os.getenv("SOM_ROOT","E:/Projects/SoM"))
+_shared = Path(__file__).resolve().parents[2] / "数据资产"
+_models, _data = (_root, _root/"dataset") if _root.exists() or "SOM_ROOT" in os.environ else (_shared/"模型", _shared)
+WEIGHTS = Path(os.getenv("WIFO_WEIGHTS", _models/"WiFo/WiFo"))
+DATA = Path(os.getenv("WIFO_DATA", _data/"RF-only_channel_dataset_for_WiFo/dataset"))
 OUT = Path("reports/01")
 DT = {"D17": .5, "D18": 1.}
 BATCHES = (1, 2, 4, 8, 16, 32)

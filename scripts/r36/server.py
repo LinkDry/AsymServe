@@ -42,7 +42,7 @@ class Server(old.System):
         self.full=[data(ds) for ds in DS]
         self.bank=Bank(dict(zip(SH,self.full)),models)
         self.inp=[list(x.view(torch.int16).numpy()) for x,_,_ in self.full]
-        lib=ctypes.CDLL("E:/Projects/AsymServe-assets/features16.dll")
+        lib=ctypes.CDLL(".local/assets/features16.dll")
         self.measure=lib.measure
         self.measure.argtypes=[ctypes.c_void_p,ctypes.c_int,ctypes.c_int,ctypes.c_int,ctypes.POINTER(ctypes.c_float)]
         self.measure.restype=None

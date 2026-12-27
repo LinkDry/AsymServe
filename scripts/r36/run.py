@@ -38,7 +38,7 @@ def manifest():
         aggregation="within-seed median, across-seed mean; include raw and all-run SLO pass",
         order_digest=sha(json.dumps(jobs("test")).encode()),
         sha256_lf={p.as_posix():sha(p.read_bytes().replace(b"\r\n",b"\n")) for p in paths},
-        dll=sha(Path("E:/Projects/AsymServe-assets/features16.dll").read_bytes()))
+        dll=sha(Path(".local/assets/features16.dll").read_bytes()))
 
 def fit(root):
     keys=["group","rate","policy","seed","rep","bid"]

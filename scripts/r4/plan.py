@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,random,hashlib
 D=Path("reports/04")
-A=Path("E:/Projects/AsymServe-assets/trace4")
+A=Path(".local/assets/trace4")
 S=Path("scripts/r4")
 frozen=json.loads(Path("reports/03_7/frozen.json").read_text())
 R=frozen["rates"]
